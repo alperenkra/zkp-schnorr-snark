@@ -1,0 +1,21 @@
+{
+  "name": "zkp-schnorr-snark",
+  "version": "1.0.0",
+  "description": "SWE-409 project: Schnorr ZKP and zk-SNARK age proof",
+  "scripts": {
+    "snark:build": "node snark/build.mjs",
+    "snark:demo": "node snark/demo.mjs",
+    "snark:test": "node --test snark/test/*.test.mjs",
+    "snark:bench": "node snark/bench.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "circom2": "^0.2.23",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.6"
+  },
+  "type": "module",
+  "private": true
+}

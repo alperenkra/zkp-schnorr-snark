@@ -1,0 +1,70 @@
+{
+  "machine": {
+    "node": "v22.23.5",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cores": 2
+  },
+  "circuit": {
+    "curve": "bn128 (BN254)",
+    "ptau_power": 12,
+    "constraints": 610,
+    "private_inputs": 2,
+    "public_inputs": 3,
+    "wires": 610,
+    "setup_ms": {
+      "compile": 1583.1,
+      "ptau_new": 304.1,
+      "ptau_contribute": 4910.5,
+      "ptau_prepare_phase2": 71857.5,
+      "groth16_setup": 444.7,
+      "groth16_contribute": 263.8,
+      "plonk_setup": 334.4
+    }
+  },
+  "schemes": [
+    {
+      "scheme": "groth16",
+      "prove": {
+        "n": 30,
+        "median_ms": 178.546,
+        "mean_ms": 179.068,
+        "stdev_ms": 13.492,
+        "min_ms": 155.04
+      },
+      "verify": {
+        "n": 30,
+        "median_ms": 18.821,
+        "mean_ms": 19.135,
+        "stdev_ms": 3.054,
+        "min_ms": 13.585
+      },
+      "proof_json_bytes": 725,
+      "proof_raw_bytes": 256,
+      "public_signals": 3,
+      "proving_key_bytes": 294795,
+      "verification_key_bytes": 3290
+    },
+    {
+      "scheme": "plonk",
+      "prove": {
+        "n": 30,
+        "median_ms": 853.025,
+        "mean_ms": 864.819,
+        "stdev_ms": 68.456,
+        "min_ms": 751.313
+      },
+      "verify": {
+        "n": 30,
+        "median_ms": 12.566,
+        "mean_ms": 12.765,
+        "stdev_ms": 2.071,
+        "min_ms": 9.725
+      },
+      "proof_json_bytes": 2097,
+      "proof_raw_bytes": 768,
+      "public_signals": 3,
+      "proving_key_bytes": 1889600,
+      "verification_key_bytes": 2041
+    }
+  ]
+}

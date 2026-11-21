@@ -1,0 +1,203 @@
+{
+  "machine": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "processor": "x86_64"
+  },
+  "groups": [
+    {
+      "group": "modp-2048",
+      "security_bits": 112,
+      "keygen": {
+        "n": 60,
+        "median_ms": 19.447,
+        "mean_ms": 19.393,
+        "stdev_ms": 1.157,
+        "min_ms": 17.187
+      },
+      "prove": {
+        "n": 60,
+        "median_ms": 19.603,
+        "mean_ms": 20.127,
+        "stdev_ms": 1.101,
+        "min_ms": 19.295
+      },
+      "verify": {
+        "n": 60,
+        "median_ms": 69.458,
+        "mean_ms": 68.922,
+        "stdev_ms": 4.734,
+        "min_ms": 61.377
+      },
+      "interactive_round": {
+        "n": 15,
+        "median_ms": 155.832,
+        "mean_ms": 149.586,
+        "stdev_ms": 10.286,
+        "min_ms": 130.188
+      },
+      "public_key_bytes": 256,
+      "proof_bytes": 512
+    },
+    {
+      "group": "modp-3072",
+      "security_bits": 128,
+      "keygen": {
+        "n": 30,
+        "median_ms": 62.892,
+        "mean_ms": 63.731,
+        "stdev_ms": 4.072,
+        "min_ms": 53.296
+      },
+      "prove": {
+        "n": 30,
+        "median_ms": 65.565,
+        "mean_ms": 65.913,
+        "stdev_ms": 3.768,
+        "min_ms": 57.571
+      },
+      "verify": {
+        "n": 30,
+        "median_ms": 219.806,
+        "mean_ms": 225.185,
+        "stdev_ms": 14.151,
+        "min_ms": 202.414
+      },
+      "interactive_round": {
+        "n": 7,
+        "median_ms": 499.17,
+        "mean_ms": 498.812,
+        "stdev_ms": 3.743,
+        "min_ms": 493.724
+      },
+      "public_key_bytes": 384,
+      "proof_bytes": 768
+    },
+    {
+      "group": "modp-4096",
+      "security_bits": 140,
+      "keygen": {
+        "n": 20,
+        "median_ms": 150.323,
+        "mean_ms": 151.17,
+        "stdev_ms": 6.888,
+        "min_ms": 138.322
+      },
+      "prove": {
+        "n": 20,
+        "median_ms": 145.019,
+        "mean_ms": 145.361,
+        "stdev_ms": 6.71,
+        "min_ms": 134.332
+      },
+      "verify": {
+        "n": 20,
+        "median_ms": 495.655,
+        "mean_ms": 486.362,
+        "stdev_ms": 25.255,
+        "min_ms": 432.997
+      },
+      "interactive_round": {
+        "n": 5,
+        "median_ms": 1159.201,
+        "mean_ms": 1139.875,
+        "stdev_ms": 101.752,
+        "min_ms": 965.512
+      },
+      "public_key_bytes": 512,
+      "proof_bytes": 1024
+    },
+    {
+      "group": "secp256k1",
+      "security_bits": 128,
+      "keygen": {
+        "n": 200,
+        "median_ms": 1.718,
+        "mean_ms": 1.914,
+        "stdev_ms": 0.371,
+        "min_ms": 1.596
+      },
+      "prove": {
+        "n": 200,
+        "median_ms": 1.658,
+        "mean_ms": 1.863,
+        "stdev_ms": 0.392,
+        "min_ms": 1.404
+      },
+      "verify": {
+        "n": 200,
+        "median_ms": 2.997,
+        "mean_ms": 3.149,
+        "stdev_ms": 0.348,
+        "min_ms": 2.713
+      },
+      "interactive_round": {
+        "n": 50,
+        "median_ms": 7.189,
+        "mean_ms": 7.223,
+        "stdev_ms": 0.224,
+        "min_ms": 6.841
+      },
+      "public_key_bytes": 33,
+      "proof_bytes": 65
+    }
+  ],
+  "soundness": [
+    {
+      "challenge_bits": 1,
+      "trials": 2000,
+      "accepted": 1013,
+      "empirical": 0.5065,
+      "theoretical": 0.5
+    },
+    {
+      "challenge_bits": 2,
+      "trials": 2000,
+      "accepted": 502,
+      "empirical": 0.251,
+      "theoretical": 0.25
+    },
+    {
+      "challenge_bits": 3,
+      "trials": 2000,
+      "accepted": 243,
+      "empirical": 0.1215,
+      "theoretical": 0.125
+    },
+    {
+      "challenge_bits": 4,
+      "trials": 2000,
+      "accepted": 123,
+      "empirical": 0.0615,
+      "theoretical": 0.0625
+    },
+    {
+      "challenge_bits": 5,
+      "trials": 2000,
+      "accepted": 62,
+      "empirical": 0.031,
+      "theoretical": 0.03125
+    },
+    {
+      "challenge_bits": 6,
+      "trials": 2000,
+      "accepted": 37,
+      "empirical": 0.0185,
+      "theoretical": 0.015625
+    },
+    {
+      "challenge_bits": 7,
+      "trials": 2000,
+      "accepted": 13,
+      "empirical": 0.0065,
+      "theoretical": 0.0078125
+    },
+    {
+      "challenge_bits": 8,
+      "trials": 2000,
+      "accepted": 4,
+      "empirical": 0.002,
+      "theoretical": 0.00390625
+    }
+  ]
+}

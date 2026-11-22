@@ -24,10 +24,18 @@ for (const scheme of SCHEMES) {
   console.log(`[${scheme}] same proof with a different date: ${await verify(scheme, forged, proof)}\n`);
 }
 
+// A 16-year-old tries to prove the same statement. The witness calculator logs the
+// failed constraint to the console, so its output is muted for this expected failure.
+const { log, error } = console;
+console.log = console.error = () => {};
+let underage;
 try {
   await prove("groth16", { birthDate: 20100101, salt, currentDate, minAge, commitment: await commit(20100101, salt) });
-  console.log("Under-18 proof generated (should not happen!)");
+  underage = "Under-18 proof generated (should not happen!)";
 } catch {
-  console.log("A 16-year-old cannot produce a proof: witness generation fails the constraint check.");
+  underage = "A 16-year-old cannot produce a proof: witness generation fails the constraint check.";
+} finally {
+  Object.assign(console, { log, error });
 }
+console.log(underage);
 process.exit(0);

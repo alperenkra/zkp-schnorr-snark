@@ -8,7 +8,7 @@
     "snark:test": "node --test snark/test/*.test.mjs",
     "snark:bench": "node snark/bench.mjs"
   },
-  "author": "",
+  "author": "Alperen Kara",
   "license": "ISC",
   "dependencies": {
     "circom2": "^0.2.23",

@@ -1,6 +1,6 @@
 # Zero-Knowledge Proofs: Schnorr Protocol and zk-SNARK Age Proof
 
-SWE-409 Introduction to Cryptology — 2026–2027 Fall, Sakarya University
+SWE-409 Introduction to Cryptology, 2026–2027 Fall, Sakarya University
 Project topic 11: Zero-Knowledge Proofs (ZKP)
 
 This project implements and tests two kinds of zero-knowledge proof and compares them experimentally:
@@ -58,7 +58,7 @@ npm run snark:bench
 python scripts/plot_results.py
 ```
 
-## Part 1 — Schnorr protocol
+## Part 1: Schnorr protocol
 
 To prove knowledge of `x` with `y = g^x`, the prover sends `t = g^r`, receives a challenge `c`, and answers `s = r + c·x mod q`. The verifier accepts if `g^s = t · y^c`. With Fiat–Shamir the challenge becomes `c = SHA-256(domain, group, g, y, t, context) mod q`, so the proof `(t, s)` needs no interaction. The `context` binds a proof to one login session.
 
@@ -76,7 +76,7 @@ To prove knowledge of `x` with `y = g^x`, the prover sends `t = g^r`, receives a
 | Nonce reuse attack | Two proofs that reuse the same nonce `r` reveal the secret key (the bug class behind the 2010 PS3 key leak) |
 | Authentication | Login works; replayed proofs, proofs for another server, expired nonces and impersonation are rejected |
 
-## Part 2 — zk-SNARK age proof
+## Part 2: zk-SNARK age proof
 
 `snark/circuits/age_check.circom` proves:
 

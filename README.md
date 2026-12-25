@@ -10,6 +10,8 @@ This project implements and tests two kinds of zero-knowledge proof and compares
 | **Schnorr protocol** | Interactive Σ-protocol and its non-interactive form (Fiat–Shamir) | Passwordless **authentication**: log in by proving knowledge of a secret key | Written from scratch in Python (no crypto libraries) |
 | **zk-SNARK** | Non-interactive succinct proof of an arbitrary computation (Groth16 and PLONK) | **Privacy-preserving identity**: prove "I am 18+" without revealing the birth date | Circuit in circom, proofs with snarkjs |
 
+The full project report, covering design, test procedures, measurements and analysis, is in [docs/project_report.pdf](docs/project_report.pdf).
+
 ## Repository layout
 
 ```
@@ -28,6 +30,7 @@ snark/              zk-SNARK age proof (circom + snarkjs)
 tests/              pytest suite for the Schnorr part
 scripts/plot_results.py   figures -> results/figures/
 results/            measured results and figures
+docs/project_report.pdf   project report
 ```
 
 ## Setup
@@ -123,3 +126,7 @@ Measured on a 2-core Intel Xeon @ 2.10 GHz (Python 3.13, Node 22). Median of 20�
 ## Security disclaimer
 
 This is educational code. The Python big-integer arithmetic is **not constant-time** and is open to timing side-channel attacks. Use audited libraries (e.g. libsecp256k1, or Ed25519 / Schnorr signatures as in BIP-340) for anything real.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
